@@ -61,6 +61,4 @@ Add your final demonstration video link to [demo/demo-video-link.md](demo/demo-v
 **Platform:** Zapier Agents  
 **Data Store:** Google Sheets
 
-## Important Security Note
 
-Do not commit API keys, passwords, OAuth credentials, private webhook URLs, or other secrets to this repository.
